@@ -1,0 +1,49 @@
+Naziv sistema: Kviz platforma (ili kako već zoveš projekat)
+
+Tehnologije:
+
+Frontend: React.js
+
+Podeljen po komponentama
+
+HTTP pozivi se obavljaju preko servisa (axios/fetch)
+
+Svi URL-ovi eksternih servisa se čitaju iz .env fajla
+
+Modeli se koriste za tipove podataka koji se razmenjuju sa backend-om
+
+Backend: ASP.NET Core MVC / Web API
+
+Troslojna arhitektura:
+
+Controller sloj – prima HTTP zahteve i vraća odgovore
+
+Service sloj – poslovna logika (kreiranje kvizova, obrada rezultata)
+
+Repository / DbContext sloj – pristup podacima u bazi
+
+DTO i modeli baze su odvojeni
+
+Implementirana REST konvencija za resurse (/api/admin/quizzes, /api/admin/results)
+
+JWT autentifikacija i autorizacija (role-based)
+
+Lozinke korisnika su heširane
+
+Konfigurabilni podaci (URL-ovi eksternih servisa, lozinke) čuvaju se u appsettings.json
+
+Baza podataka: SQL Server
+
+Tabele: Users, Quizzes, Questions, AnswerOptions, UserQuizResults
+
+Tok podataka (workflow):
+
+Korisnik pristupa frontend-u
+
+Komponente pozivaju servise koji šalju HTTP zahteve backend-u
+
+Backend Controller prima zahtev → Service sloj obrađuje → Repository/DbContext čita/pisuje podatke u bazu
+
+DTO modeli se mapiraju iz/za modele baze
+
+Rezultat se vraća ka frontend-u, gde servisi prosleđuju podatke komponentama.

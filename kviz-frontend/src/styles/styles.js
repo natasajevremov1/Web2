@@ -1,0 +1,95 @@
+// src/styles/authStyles.js
+
+export const styles = {
+  page: {
+    minHeight: "100vh",
+    background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    padding: "20px",
+  },
+  card: {
+    background: "white",
+    padding: "40px",
+    borderRadius: "12px",
+    boxShadow: "0 10px 30px rgba(0, 0, 0, 0.1)",
+    width: "100%",
+    maxWidth: "400px",
+    textAlign: "center",
+  },
+  title: {
+    marginBottom: "8px",
+    color: "#333",
+    fontWeight: "700",
+    fontSize: "28px",
+  },
+  subtitle: {
+    marginBottom: "25px",
+    color: "#666",
+    fontSize: "16px",
+  },
+  form: {
+    display: "flex",
+    flexDirection: "column",
+    gap: "15px",
+  },
+  input: {
+    padding: "12px 15px",
+    fontSize: "16px",
+    borderRadius: "6px",
+    border: "1.5px solid #ddd",
+    outline: "none",
+    transition: "border-color 0.3s",
+  },
+  button: {
+    backgroundColor: "#667eea",
+    color: "white",
+    padding: "12px",
+    border: "none",
+    borderRadius: "6px",
+    fontWeight: "700",
+    fontSize: "16px",
+    cursor: "pointer",
+    transition: "background-color 0.3s",
+  },
+  buttonDisabled: {
+    backgroundColor: "#a3a3a3",
+    color: "white",
+    padding: "12px",
+    border: "none",
+    borderRadius: "6px",
+    fontWeight: "700",
+    fontSize: "16px",
+    cursor: "not-allowed",
+  },
+  errorBox: {
+    marginBottom: "20px",
+    backgroundColor: "#ffcccc",
+    color: "#cc0000",
+    padding: "10px",
+    borderRadius: "6px",
+    fontWeight: "600",
+  },
+  registerText: {
+    marginTop: "20px",
+    fontSize: "14px",
+    color: "#555",
+  },
+  registerLink: {
+    color: "#667eea",
+    fontWeight: "600",
+    textDecoration: "none",
+  },
+  loginText: {
+    marginTop: "20px",
+    fontSize: "14px",
+    color: "#555",
+  },
+  loginLink: {
+    color: "#667eea",
+    fontWeight: "600",
+    textDecoration: "none",
+  },
+  
+};

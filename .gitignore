@@ -1,0 +1,30 @@
+# Sistem
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.mdf
+*.ldf
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Dotnet
+bin/
+obj/
+
+# OS folderi
+AppData/
+Documents/
+Downloads/
+Desktop/
+OneDrive/
